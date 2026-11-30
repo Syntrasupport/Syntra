@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none">
+  <rect width="64" height="64" rx="14" fill="#0A0A0B"/>
+  <!-- Outer Shield -->
+  <path d="M32 8L52 15.5V30.5C52 43.2 43.3 52.8 32 57C20.7 52.8 12 43.2 12 30.5V15.5L32 8Z" stroke="#D4AF37" stroke-width="3.2" stroke-linejoin="round"/>
+  <!-- Inner Shield Hairline -->
+  <path d="M32 12.2L48 18.2V30.3C48 40.7 41 48.6 32 52.3C23 48.6 16 40.7 16 30.3V18.2L32 12.2Z" stroke="#D4AF37" stroke-width="1.1" stroke-opacity="0.7" stroke-linejoin="round"/>
+  <!-- S-Circuit Path -->
+  <path d="M39.5 23.2C38.4 20.6 35.6 19.2 32.1 19.2C27.2 19.2 24.3 21.8 24.3 25.2C24.3 29.1 28.4 30.4 32.5 31.6C36.8 32.8 40.3 34.4 40.3 38.6C40.3 42.5 36.8 45.2 31.8 45.2C27.8 45.2 24.6 43.5 23.4 40.8" stroke="#D4AF37" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Endpoint Nodes -->
+  <circle cx="39.5" cy="23.2" r="2.7" fill="#D4AF37"/>
+  <circle cx="23.4" cy="40.8" r="2.7" fill="#D4AF37"/>
+</svg>

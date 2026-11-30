@@ -1,0 +1,838 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SYNTRA — We secure the Century | SOC Diploma &amp; Tech Learning Center</title>
+  <meta name="description"
+    content="Syntra is a technology learning center teaching Cybersecurity, AI, Data Science, and Web Development. Enroll now in our flagship SOC Diploma." />
+  <meta name="theme-color" content="#0A0A0B" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+
+  <!-- Syntra Brand Typography: Poppins (Primary), Cairo (Arabic Companion), JetBrains Mono (Code/Terminal) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body id="top">
+  <!-- Interactive Ambient Circuit Canvas (10-35% opacity, never obscures text) -->
+  <canvas id="circuit-canvas" aria-hidden="true"></canvas>
+
+  <!-- Sticky Navigation Header -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-inner">
+      <!-- Navbar Lockup (<200px wide: tagline omitted per Brand Guidelines p.06) -->
+      <a href="#top" class="brand-lockup brand-lockup--compact" aria-label="SYNTRA Home">
+        <svg class="syntra-shield" viewBox="0 0 64 64" width="38" height="38" fill="none" aria-hidden="true">
+          <path d="M32 6L54 14.5V31C54 44.5 44.5 54.8 32 59C19.5 54.8 10 44.5 10 31V14.5L32 6Z" stroke="#D4AF37"
+            stroke-width="3.2" stroke-linejoin="round" />
+          <path d="M32 10.6L49.5 17.4V30.8C49.5 41.8 41.8 50.3 32 54C22.2 50.3 14.5 41.8 14.5 30.8V17.4L32 10.6Z"
+            stroke="#D4AF37" stroke-width="1.1" stroke-opacity="0.72" stroke-linejoin="round" />
+          <path
+            d="M40 22.5C38.8 19.7 35.8 18.2 32.1 18.2C26.9 18.2 23.8 21 23.8 24.7C23.8 28.9 28.2 30.3 32.6 31.6C37.2 32.9 41 34.6 41 39.1C41 43.3 37.2 46.2 31.8 46.2C27.5 46.2 24.1 44.3 22.8 41.4"
+            stroke="#D4AF37" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+          <circle cx="40" cy="22.5" r="2.8" fill="#D4AF37" />
+          <circle cx="22.8" cy="41.4" r="2.8" fill="#D4AF37" />
+        </svg>
+        <span class="brand-wordmark">SYNTRA</span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Primary Navigation">
+        <!-- Ordering Rule: Cybersecurity / SOC Diploma always first -->
+        <a href="#soc-diploma" class="nav-link" data-i18n="nav.soc">SOC Diploma</a>
+        <a href="#curriculum" class="nav-link" data-i18n="nav.curriculum">Curriculum</a>
+        <a href="#soc-lab" class="nav-link" data-i18n="nav.lab">Live SOC Lab</a>
+        <a href="#tracks" class="nav-link" data-i18n="nav.tracks">Tracks</a>
+        <a href="#about" class="nav-link" data-i18n="nav.about">About</a>
+        <a href="#enroll" class="nav-link" data-i18n="nav.enroll">Subscribe</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="lang-toggle" id="lang-toggle" aria-label="Switch language">
+          <span class="lang-pill is-active" data-lang="en">EN</span>
+          <span class="lang-sep">/</span>
+          <span class="lang-pill" data-lang="ar">AR</span>
+        </button>
+
+        <a href="https://wa.me/201069053573?text=Hello%20Syntra%20Team%2C%20I%20would%20like%20to%20know%20more%20details%20and%20subscribe%20to%20the%20SOC%20Diploma."
+          target="_blank" rel="noopener noreferrer" class="btn btn-gold btn-sm nav-cta" data-wa-link="header">
+          <svg class="wa-icon" viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+            <path
+              d="M12.04 2C6.52 2 2.04 6.48 2.04 12c0 1.77.46 3.5 1.34 5.02L2 22l5.12-1.34A9.96 9.96 0 0 0 12.04 22c5.52 0 10-4.48 10-10S17.56 2 12.04 2zm5.82 14.12c-.25.7-1.45 1.34-2.01 1.42-.52.08-1.18.11-1.91-.12-.44-.14-1-.33-1.72-.64-3.03-1.31-5.01-4.37-5.16-4.57-.15-.2-1.23-1.64-1.23-3.13 0-1.49.78-2.22 1.06-2.52.28-.3.6-.38.8-.38.2 0 .4 0 .58.01.19.01.44-.07.69.53.25.6.86 2.1.94 2.25.08.15.13.33.03.53-.1.2-.15.33-.3.5-.15.18-.32.39-.45.53-.15.15-.31.31-.13.61.18.3.79 1.3 1.7 2.11 1.17 1.04 2.15 1.36 2.45 1.51.3.15.48.13.66-.08.18-.2.75-.88.95-1.18.2-.3.4-.25.67-.15.28.1 1.74.82 2.04.97.3.15.5.22.58.35.07.12.07.72-.18 1.42z" />
+          </svg>
+          <span data-i18n="nav.cta">WhatsApp Us</span>
+        </a>
+
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation menu"
+          aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section class="hero section" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="eyebrow-row">
+            <span class="badge-label">
+              <span class="pulse-dot" aria-hidden="true"></span>
+              <span data-i18n="hero.eyebrow">TRACK 01 · FLAGSHIP · ENROLLMENT OPEN</span>
+            </span>
+          </div>
+
+          <h1 id="hero-title" class="hero-title">
+            <span data-i18n="hero.titleStart">We secure the</span>
+            <span class="text-gold-gradient" data-i18n="hero.titleGold">Century.</span>
+          </h1>
+          <div class="gold-rule" aria-hidden="true"></div>
+
+          <p class="hero-subtitle" data-i18n="hero.subtitle">
+            Syntra launches with our flagship <strong class="text-ivory">SOC Diploma</strong> — practical, mentor-led
+            Security Operations Center training designed to turn ambitious learners into job-ready cyber defenders.
+          </p>
+
+          <div class="hero-actions">
+            <a href="https://wa.me/201069053573?text=Hello%20Syntra%20Team%2C%20I%20want%20to%20know%20more%20details%20and%20subscribe%20to%20the%20SOC%20Diploma."
+              target="_blank" rel="noopener noreferrer" class="btn btn-gold btn-lg" data-wa-link="hero">
+              <svg class="wa-icon" viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M12.04 2C6.52 2 2.04 6.48 2.04 12c0 1.77.46 3.5 1.34 5.02L2 22l5.12-1.34A9.96 9.96 0 0 0 12.04 22c5.52 0 10-4.48 10-10S17.56 2 12.04 2zm5.82 14.12c-.25.7-1.45 1.34-2.01 1.42-.52.08-1.18.11-1.91-.12-.44-.14-1-.33-1.72-.64-3.03-1.31-5.01-4.37-5.16-4.57-.15-.2-1.23-1.64-1.23-3.13 0-1.49.78-2.22 1.06-2.52.28-.3.6-.38.8-.38.2 0 .4 0 .58.01.19.01.44-.07.69.53.25.6.86 2.1.94 2.25.08.15.13.33.03.53-.1.2-.15.33-.3.5-.15.18-.32.39-.45.53-.15.15-.31.31-.13.61.18.3.79 1.3 1.7 2.11 1.17 1.04 2.15 1.36 2.45 1.51.3.15.48.13.66-.08.18-.2.75-.88.95-1.18.2-.3.4-.25.67-.15.28.1 1.74.82 2.04.97.3.15.5.22.58.35.07.12.07.72-.18 1.42z" />
+              </svg>
+              <span data-i18n="hero.ctaPrimary">Subscribe &amp; Details on WhatsApp</span>
+            </a>
+
+            <a href="#curriculum" class="btn btn-outline btn-lg" data-i18n="hero.ctaSecondary">
+              Explore SOC Curriculum
+            </a>
+          </div>
+
+          <div class="hero-metrics" aria-label="Program highlights">
+            <div class="metric-item">
+              <span class="metric-num">01</span>
+              <span class="metric-label" data-i18n="hero.m1">Flagship Launch: SOC Diploma</span>
+            </div>
+            <div class="metric-divider" aria-hidden="true"></div>
+            <div class="metric-item">
+              <span class="metric-num">100%</span>
+              <span class="metric-label" data-i18n="hero.m2">Hands-On Labs &amp; Real Tools</span>
+            </div>
+            <div class="metric-divider" aria-hidden="true"></div>
+            <div class="metric-item">
+              <span class="metric-num">5</span>
+              <span class="metric-label" data-i18n="hero.m3">Core Tech Tracks Roadmap</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Brand & SOC Showcase Card (Inspired by Guidelines p.12 & p.18) -->
+        <div class="hero-visual">
+          <div class="showcase-shell">
+            <div class="showcase-tabs" role="tablist" aria-label="Interactive preview mode">
+              <button type="button" class="showcase-tab is-active" role="tab" aria-selected="true"
+                data-preview-tab="terminal" data-i18n="preview.tabTerminal">
+                SOC Telemetry
+              </button>
+              <button type="button" class="showcase-tab" role="tab" aria-selected="false" data-preview-tab="badge"
+                data-i18n="preview.tabBadge">
+                Learner ID
+              </button>
+            </div>
+
+            <!-- Panel 1: Interactive SIEM / Terminal Preview -->
+            <div class="showcase-panel is-active" id="preview-terminal" role="tabpanel">
+              <div class="terminal-chrome">
+                <div class="terminal-dots" aria-hidden="true">
+                  <span></span><span></span><span></span>
+                </div>
+                <span class="terminal-title">syntra-soc-siem · node-01</span>
+                <span class="terminal-status">LIVE</span>
+              </div>
+
+              <div class="terminal-body">
+                <div class="code-line"><span class="code-prompt">$</span> <span id="typed-cmd">nmap -sV --script vuln
+                    target.local</span></div>
+                <div class="telemetry-feed" id="telemetry-feed">
+                  <div class="telemetry-row">
+                    <span class="t-time">22:14:08</span>
+                    <span class="t-sev sev-high">HIGH</span>
+                    <span class="t-msg">Multiple failed SSH logins from 185.220.101.4</span>
+                  </div>
+                  <div class="telemetry-row">
+                    <span class="t-time">22:14:19</span>
+                    <span class="t-sev sev-med">MED</span>
+                    <span class="t-msg">Encoded PowerShell process spawned by WINWORD.EXE</span>
+                  </div>
+                  <div class="telemetry-row">
+                    <span class="t-time">22:14:31</span>
+                    <span class="t-sev sev-low">INFO</span>
+                    <span class="t-msg">SIEM correlation rule #402 triggered containment alert</span>
+                  </div>
+                </div>
+
+                <div class="terminal-actions">
+                  <span class="terminal-hint" data-i18n="preview.clickAction">Inspect an alert vector:</span>
+                  <div class="vector-pills">
+                    <button type="button" class="vector-btn is-active" data-vector="ssh">SSH Brute Force</button>
+                    <button type="button" class="vector-btn" data-vector="macro">Malicious Macro</button>
+                    <button type="button" class="vector-btn" data-vector="dns">DNS Exfil</button>
+                  </div>
+                </div>
+                <div class="vector-output" id="vector-output">
+                  <span class="vo-label">PLAYBOOK RESPONSE:</span>
+                  <span class="vo-text">Correlate source IP in firewall logs, verify geo-anomaly, block 185.220.101.4 at
+                    perimeter &amp; enforce key-based auth.</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Panel 2: Interactive Learner ID Card (Guidelines p.18) -->
+            <div class="showcase-panel" id="preview-badge" role="tabpanel" hidden>
+              <div class="learner-id-wrapper">
+                <div class="learner-card">
+                  <div class="learner-card-banner">
+                    <span>SYNTRA</span>
+                    <span class="learner-cohort">2027 COHORT</span>
+                  </div>
+                  <div class="learner-card-body">
+                    <svg class="learner-shield" viewBox="0 0 64 64" width="76" height="76" fill="none"
+                      aria-hidden="true">
+                      <path d="M32 6L54 14.5V31C54 44.5 44.5 54.8 32 59C19.5 54.8 10 44.5 10 31V14.5L32 6Z"
+                        stroke="#D4AF37" stroke-width="3.2" stroke-linejoin="round" />
+                      <path
+                        d="M32 10.6L49.5 17.4V30.8C49.5 41.8 41.8 50.3 32 54C22.2 50.3 14.5 41.8 14.5 30.8V17.4L32 10.6Z"
+                        stroke="#D4AF37" stroke-width="1.1" stroke-opacity="0.72" stroke-linejoin="round" />
+                      <path
+                        d="M40 22.5C38.8 19.7 35.8 18.2 32.1 18.2C26.9 18.2 23.8 21 23.8 24.7C23.8 28.9 28.2 30.3 32.6 31.6C37.2 32.9 41 34.6 41 39.1C41 43.3 37.2 46.2 31.8 46.2C27.5 46.2 24.1 44.3 22.8 41.4"
+                        stroke="#D4AF37" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+                      <circle cx="40" cy="22.5" r="2.8" fill="#D4AF37" />
+                      <circle cx="22.8" cy="41.4" r="2.8" fill="#D4AF37" />
+                    </svg>
+                    <div class="learner-name" id="badge-name-preview">Future SOC Analyst</div>
+                    <div class="learner-track">CYBERSECURITY · SOC DIPLOMA</div>
+                    <div class="gold-rule gold-rule--center" aria-hidden="true"></div>
+                    <div class="learner-id-num">ID · SYNTRA-SOC-01</div>
+                  </div>
+                </div>
+
+                <div class="badge-customizer">
+                  <label for="badge-name-input" class="input-label" data-i18n="preview.namePrompt">Preview your Syntra
+                    Learner ID:</label>
+                  <input type="text" id="badge-name-input" class="text-input" maxlength="28"
+                    placeholder="Type your name..." autocomplete="name" />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FLAGSHIP COURSE BANNER: SOC DIPLOMA -->
+    <section id="soc-diploma" class="section section-alt" aria-labelledby="soc-title">
+      <div class="container">
+        <div class="flagship-banner">
+          <div class="flagship-accent-bar" aria-hidden="true"></div>
+          <div class="flagship-content">
+            <div class="flagship-meta">
+              <span class="label-mono">TRACK 01 · FLAGSHIP LAUNCH</span>
+              <span class="pill-open" data-i18n="soc.status">ENROLLMENT OPEN</span>
+            </div>
+            <h2 id="soc-title" class="section-title" data-i18n="soc.title">SOC Diploma — Security Operations Center</h2>
+            <div class="gold-rule" aria-hidden="true"></div>
+            <p class="section-lead" data-i18n="soc.lead">
+              Learn it. Build it. Defend it. Our inaugural diploma prepares you for Tier-1 &amp; Tier-2 SOC Analyst
+              roles through real telemetry, incident triage, and live blue-team simulations — guided by practicing
+              security engineers.
+            </p>
+
+            <div class="soc-outcomes-grid">
+              <div class="outcome-card">
+                <div class="outcome-num">01</div>
+                <h3 data-i18n="soc.o1Title">24/7 Defense Mindset</h3>
+                <p data-i18n="soc.o1Desc">Understand attacker TTPs through MITRE ATT&amp;CK and spot threats before they
+                  escalate.</p>
+              </div>
+              <div class="outcome-card">
+                <div class="outcome-num">02</div>
+                <h3 data-i18n="soc.o2Title">SIEM &amp; Log Mastery</h3>
+                <p data-i18n="soc.o2Desc">Build queries, correlate alerts, and investigate Windows, Linux, and network
+                  logs.</p>
+              </div>
+              <div class="outcome-card">
+                <div class="outcome-num">03</div>
+                <h3 data-i18n="soc.o3Title">Incident Response Playbooks</h3>
+                <p data-i18n="soc.o3Desc">Contain phishing, malware, and credential attacks with structured analyst
+                  reporting.</p>
+              </div>
+              <div class="outcome-card">
+                <div class="outcome-num">04</div>
+                <h3 data-i18n="soc.o4Title">Career-Ready Portfolio</h3>
+                <p data-i18n="soc.o4Desc">Graduate with documented lab investigations, detection rules, and mock SOC
+                  interviews.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE CURRICULUM EXPLORER -->
+    <section id="curriculum" class="section" aria-labelledby="curriculum-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="label-mono" data-i18n="curr.eyebrow">STRUCTURED PROGRESSION</span>
+          <h2 id="curriculum-title" class="section-title" data-i18n="curr.title">SOC Diploma Curriculum</h2>
+          <div class="gold-rule" aria-hidden="true"></div>
+          <p class="section-desc" data-i18n="curr.desc">
+            Select any of our 7 core modules below to inspect the hands-on skills, tools, and terminal workflows covered
+            in the SOC Diploma.
+          </p>
+        </div>
+
+        <div class="curriculum-layout">
+          <div class="phase-selector" role="tablist" aria-label="SOC Diploma Modules">
+            <button type="button" class="phase-btn is-active" role="tab" aria-selected="true" data-phase="0">
+              <span class="phase-num">MODULE 01</span>
+              <span class="phase-name" data-i18n="curr.m1Name">Networking Fundamentals for SOC</span>
+            </button>
+            <button type="button" class="phase-btn" role="tab" aria-selected="false" data-phase="1">
+              <span class="phase-num">MODULE 02</span>
+              <span class="phase-name" data-i18n="curr.m2Name">Active Directory &amp; Windows Fundamentals</span>
+            </button>
+            <button type="button" class="phase-btn" role="tab" aria-selected="false" data-phase="2">
+              <span class="phase-num">MODULE 03</span>
+              <span class="phase-name" data-i18n="curr.m3Name">Linux Administration I</span>
+            </button>
+            <button type="button" class="phase-btn" role="tab" aria-selected="false" data-phase="3">
+              <span class="phase-num">MODULE 04</span>
+              <span class="phase-name" data-i18n="curr.m4Name">CyberOps</span>
+            </button>
+            <button type="button" class="phase-btn" role="tab" aria-selected="false" data-phase="4">
+              <span class="phase-num">MODULE 05</span>
+              <span class="phase-name" data-i18n="curr.m5Name">SANS SEC450</span>
+            </button>
+            <button type="button" class="phase-btn" role="tab" aria-selected="false" data-phase="5">
+              <span class="phase-num">MODULE 06</span>
+              <span class="phase-name" data-i18n="curr.m6Name">SIEM Solutions</span>
+            </button>
+            <button type="button" class="phase-btn" role="tab" aria-selected="false" data-phase="6">
+              <span class="phase-num">MODULE 07</span>
+              <span class="phase-name" data-i18n="curr.m7Name">Introduction to Incident Response &amp; Digital
+                Forensics</span>
+            </button>
+          </div>
+
+          <div class="phase-detail card-carbon" id="phase-detail" role="tabpanel">
+            <div class="phase-detail-top">
+              <span class="label-mono" id="phase-tag">MODULE 01 · NETWORK FOUNDATIONS</span>
+              <span class="phase-mode-badge" id="phase-badge">Hands-On Labs</span>
+            </div>
+            <h3 class="phase-detail-title" id="phase-detail-title">Networking Fundamentals for SOC</h3>
+            <p class="phase-detail-summary" id="phase-detail-summary">
+              Build an unshakable technical base before touching enterprise defense tools. Understand how packets move,
+              how operating systems execute processes, and where attackers hide.
+            </p>
+
+            <div class="phase-columns">
+              <div>
+                <h4 class="sub-heading" data-i18n="curr.topicsLabel">Core Topics</h4>
+                <ul class="topic-list" id="phase-topics"></ul>
+              </div>
+              <div>
+                <h4 class="sub-heading" data-i18n="curr.toolsLabel">Tools &amp; Lab Focus</h4>
+                <div class="tool-chips" id="phase-tools"></div>
+                <div class="mini-terminal">
+                  <div class="mini-terminal-label">LAB COMMAND PREVIEW</div>
+                  <code id="phase-cmd">$ tcpdump -i eth0 -n 'tcp[tcpflags] &amp; tcp-syn != 0'</code>
+                </div>
+              </div>
+            </div>
+
+            <div class="phase-footer">
+              <a id="phase-wa-btn"
+                href="https://wa.me/201069053573?text=Hello%20Syntra%2C%20I%20would%20like%20the%20full%20syllabus%20and%20details%20for%20the%20SOC%20Diploma."
+                target="_blank" rel="noopener noreferrer" class="btn btn-gold btn-sm">
+                <span data-i18n="curr.askWa">Request Full Syllabus on WhatsApp</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE MINI-LAB: STEP INTO THE SOC -->
+    <section id="soc-lab" class="section section-alt" aria-labelledby="lab-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="label-mono" data-i18n="lab.eyebrow">INTERACTIVE CHALLENGE</span>
+          <h2 id="lab-title" class="section-title" data-i18n="lab.title">Step Into the SOC Analyst Seat</h2>
+          <div class="gold-rule" aria-hidden="true"></div>
+          <p class="section-desc" data-i18n="lab.desc">
+            We teach by building, breaking, and fixing. Try triaging 3 real-world security alerts right now to
+            experience how a Syntra SOC learner thinks.
+          </p>
+        </div>
+
+        <div class="soc-lab-card card-carbon">
+          <div class="lab-topbar">
+            <div class="lab-progress">
+              <span class="label-mono" id="lab-step-label">SCENARIO 1 OF 3</span>
+              <div class="lab-dots" id="lab-dots" aria-hidden="true">
+                <span class="is-current"></span><span></span><span></span>
+              </div>
+            </div>
+            <div class="lab-score">
+              <span class="label-mono">READINESS SCORE:</span>
+              <strong id="lab-score-val" class="text-gold">0 / 3</strong>
+            </div>
+          </div>
+
+          <div id="lab-active-view">
+            <div class="lab-alert-box">
+              <div class="lab-alert-head">
+                <span class="t-sev sev-high" id="lab-severity">CRITICAL ALERT</span>
+                <span class="lab-source" id="lab-source">Source: Auth Logs · Linux Gateway</span>
+              </div>
+              <pre class="lab-log" id="lab-log"></pre>
+            </div>
+
+            <h3 class="lab-question" id="lab-question"></h3>
+            <div class="lab-options" id="lab-options"></div>
+
+            <div class="lab-feedback" id="lab-feedback" hidden>
+              <div class="feedback-status" id="feedback-status"></div>
+              <p class="feedback-explain" id="feedback-explain"></p>
+              <button type="button" class="btn btn-gold btn-sm" id="lab-next-btn">Next Scenario</button>
+            </div>
+          </div>
+
+          <div id="lab-complete-view" hidden>
+            <div class="lab-result-box">
+              <span class="label-mono">TRIAGE COMPLETE</span>
+              <h3 class="lab-result-title" id="lab-result-title"></h3>
+              <p class="lab-result-desc" id="lab-result-desc"></p>
+              <div class="lab-result-actions">
+                <a id="lab-wa-cta"
+                  href="https://wa.me/201069053573?text=Hello%20Syntra%2C%20I%20completed%20the%20SOC%20Mini-Lab%20and%20want%20to%20join%20the%20SOC%20Diploma!"
+                  target="_blank" rel="noopener noreferrer" class="btn btn-gold">
+                  <span data-i18n="lab.joinWa">Start Your SOC Diploma on WhatsApp</span>
+                </a>
+                <button type="button" class="btn btn-outline" id="lab-restart-btn" data-i18n="lab.retry">Retry
+                  Simulation</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LEARNING TRACKS (STRICT ORDERING RULE: CYBERSECURITY ALWAYS #01) -->
+    <section id="tracks" class="section" aria-labelledby="tracks-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="label-mono" data-i18n="tracks.eyebrow">THE SYNTRA ECOSYSTEM</span>
+          <h2 id="tracks-title" class="section-title" data-i18n="tracks.title">Learning Tracks</h2>
+          <div class="gold-rule" aria-hidden="true"></div>
+          <p class="section-desc" data-i18n="tracks.desc">
+            Cybersecurity leads every discipline we teach. We are launching first with the SOC Diploma, followed by our
+            upcoming technology tracks.
+          </p>
+        </div>
+
+        <div class="tracks-grid">
+          <!-- 01 FLAGSHIP TRACK: CYBERSECURITY (Metallic Gold Gradient, Black Ink & Black Icon per Guidelines p.13 & p.14) -->
+          <article class="track-card track-card--flagship">
+            <div class="track-head">
+              <div class="track-icon-box track-icon-box--black" aria-hidden="true">
+                <!-- Guidelines p.14: Cybersecurity Shield with Keyhole (2px stroke, round caps) -->
+                <svg viewBox="0 0 48 48" width="44" height="44" fill="none">
+                  <path d="M24 6L39 11.8V23.5C39 33 32.5 39.8 24 43C15.5 39.8 9 33 9 23.5V11.8L24 6Z" stroke="#0A0A0B"
+                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                  <circle cx="24" cy="21.5" r="3.5" stroke="#0A0A0B" stroke-width="2" />
+                  <path d="M24 25V31" stroke="#0A0A0B" stroke-width="2" stroke-linecap="round" />
+                </svg>
+              </div>
+              <span class="track-num">01</span>
+            </div>
+
+            <div class="track-body">
+              <span class="track-kicker" data-i18n="tracks.t1Kicker">FLAGSHIP TRACK · ENROLLING NOW</span>
+              <h3 class="track-title" data-i18n="tracks.t1Title">Cybersecurity</h3>
+              <p class="track-copy" data-i18n="tracks.t1Copy">
+                Defend systems, networks and data. The skill that secures everything else. Launching now with the
+                <strong>SOC Diploma</strong>.
+              </p>
+            </div>
+
+            <div class="track-foot">
+              <a href="https://wa.me/201069053573?text=Hello%20Syntra%2C%20I%20want%20to%20subscribe%20to%20Track%2001%20Cybersecurity%20(SOC%20Diploma)."
+                target="_blank" rel="noopener noreferrer" class="btn btn-black btn-sm">
+                <span data-i18n="tracks.t1Cta">Enroll in SOC Diploma</span>
+              </a>
+            </div>
+          </article>
+
+          <div class="tracks-secondary-grid">
+            <!-- 02 ARTIFICIAL INTELLIGENCE -->
+            <article class="track-card card-carbon">
+              <div class="track-head">
+                <div class="track-icon-box" aria-hidden="true">
+                  <!-- Guidelines p.14: AI Hexagonal Neural Network -->
+                  <svg viewBox="0 0 48 48" width="44" height="44" fill="none">
+                    <polygon points="24,8 37,16 37,32 24,40 11,32 11,16" stroke="#D4AF37" stroke-width="2"
+                      stroke-linejoin="round" />
+                    <circle cx="24" cy="24" r="4.5" stroke="#D4AF37" stroke-width="2" />
+                    <path d="M24 8V19.5M24 28.5V40M11 16L20 21.5M28 26.5L37 32M37 16L28 21.5M20 26.5L11 32"
+                      stroke="#D4AF37" stroke-width="2" stroke-linecap="round" />
+                    <circle cx="24" cy="8" r="2.2" fill="#D4AF37" />
+                    <circle cx="37" cy="16" r="2.2" fill="#D4AF37" />
+                    <circle cx="37" cy="32" r="2.2" fill="#D4AF37" />
+                    <circle cx="24" cy="40" r="2.2" fill="#D4AF37" />
+                    <circle cx="11" cy="32" r="2.2" fill="#D4AF37" />
+                    <circle cx="11" cy="16" r="2.2" fill="#D4AF37" />
+                  </svg>
+                </div>
+                <span class="track-num">02</span>
+              </div>
+              <div class="track-body">
+                <h3 class="track-title" data-i18n="tracks.t2Title">Artificial Intelligence</h3>
+                <p class="track-copy" data-i18n="tracks.t2Copy">Build intelligent systems with security-first
+                  architecture.</p>
+              </div>
+              <div class="track-foot">
+                <span class="coming-pill" data-i18n="tracks.comingSoon">Coming Soon</span>
+                <button type="button" class="notify-link" data-notify-track="Artificial Intelligence"
+                  data-i18n="tracks.notify">Notify me →</button>
+              </div>
+            </article>
+
+            <!-- 03 DATA SCIENCE -->
+            <article class="track-card card-carbon">
+              <div class="track-head">
+                <div class="track-icon-box" aria-hidden="true">
+                  <!-- Guidelines p.14: Data Science Ascending Bars -->
+                  <svg viewBox="0 0 48 48" width="44" height="44" fill="none">
+                    <path d="M8 38H40" stroke="#D4AF37" stroke-width="2" stroke-linecap="round" />
+                    <rect x="11" y="27" width="6" height="11" rx="1" stroke="#D4AF37" stroke-width="2" />
+                    <rect x="21" y="20" width="6" height="18" rx="1" stroke="#D4AF37" stroke-width="2" />
+                    <rect x="31" y="12" width="6" height="26" rx="1" stroke="#D4AF37" stroke-width="2" />
+                    <circle cx="34" cy="12" r="2.5" fill="#D4AF37" />
+                  </svg>
+                </div>
+                <span class="track-num">03</span>
+              </div>
+              <div class="track-body">
+                <h3 class="track-title" data-i18n="tracks.t3Title">Data Science</h3>
+                <p class="track-copy" data-i18n="tracks.t3Copy">Turn raw data into clear, defensible decisions.</p>
+              </div>
+              <div class="track-foot">
+                <span class="coming-pill" data-i18n="tracks.comingSoon">Coming Soon</span>
+                <button type="button" class="notify-link" data-notify-track="Data Science"
+                  data-i18n="tracks.notify">Notify me →</button>
+              </div>
+            </article>
+
+            <!-- 04 WEB DEVELOPMENT -->
+            <article class="track-card card-carbon">
+              <div class="track-head">
+                <div class="track-icon-box" aria-hidden="true">
+                  <!-- Guidelines p.14: Web Development </> -->
+                  <svg viewBox="0 0 48 48" width="44" height="44" fill="none">
+                    <path d="M17 16L9 24L17 32" stroke="#D4AF37" stroke-width="2" stroke-linecap="round"
+                      stroke-linejoin="round" />
+                    <path d="M31 16L39 24L31 32" stroke="#D4AF37" stroke-width="2" stroke-linecap="round"
+                      stroke-linejoin="round" />
+                    <path d="M27 12L21 36" stroke="#D4AF37" stroke-width="2" stroke-linecap="round" />
+                  </svg>
+                </div>
+                <span class="track-num">04</span>
+              </div>
+              <div class="track-body">
+                <h3 class="track-title" data-i18n="tracks.t4Title">Web Development</h3>
+                <p class="track-copy" data-i18n="tracks.t4Copy">Build secure, modern web applications from the ground
+                  up.</p>
+              </div>
+              <div class="track-foot">
+                <span class="coming-pill" data-i18n="tracks.comingSoon">Coming Soon</span>
+                <button type="button" class="notify-link" data-notify-track="Web Development"
+                  data-i18n="tracks.notify">Notify me →</button>
+              </div>
+            </article>
+
+            <!-- 05 MORE TRACKS -->
+            <article class="track-card card-carbon">
+              <div class="track-head">
+                <div class="track-icon-box" aria-hidden="true">
+                  <!-- Guidelines p.14: More Tracks (+) inside circle -->
+                  <svg viewBox="0 0 48 48" width="44" height="44" fill="none">
+                    <circle cx="24" cy="24" r="15" stroke="#D4AF37" stroke-width="2" />
+                    <path d="M24 16V32M16 24H32" stroke="#D4AF37" stroke-width="2" stroke-linecap="round" />
+                  </svg>
+                </div>
+                <span class="track-num">05</span>
+              </div>
+              <div class="track-body">
+                <h3 class="track-title" data-i18n="tracks.t5Title">More Tracks</h3>
+                <p class="track-copy" data-i18n="tracks.t5Copy">The century keeps evolving. New specialized diplomas
+                  ahead.</p>
+              </div>
+              <div class="track-foot">
+                <span class="coming-pill" data-i18n="tracks.roadmap">Roadmap</span>
+                <button type="button" class="notify-link" data-notify-track="Upcoming Syntra Tracks"
+                  data-i18n="tracks.inquire">Ask on WhatsApp →</button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BRAND STORY: MISSION, VISION & 5 CORE VALUES -->
+    <section id="about" class="section section-alt" aria-labelledby="about-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="label-mono" data-i18n="about.eyebrow">WHO WE ARE</span>
+          <h2 id="about-title" class="section-title" data-i18n="about.title">Built on a Security-First Mindset</h2>
+          <div class="gold-rule" aria-hidden="true"></div>
+          <p class="section-desc" data-i18n="about.desc">
+            For ambitious learners who want a career in technology, Syntra is the learning center that puts security
+            first across every track.
+          </p>
+        </div>
+
+        <div class="mv-grid">
+          <div class="mv-card card-carbon">
+            <div class="gold-rule-sm" aria-hidden="true"></div>
+            <span class="label-mono" data-i18n="about.missionLabel">OUR MISSION</span>
+            <p data-i18n="about.mission">
+              To equip learners with practical, job-ready technology skills, led by a security-first mindset, so they
+              can build and protect the world they will work in.
+            </p>
+          </div>
+          <div class="mv-card card-carbon">
+            <div class="gold-rule-sm" aria-hidden="true"></div>
+            <span class="label-mono" data-i18n="about.visionLabel">OUR VISION</span>
+            <p data-i18n="about.vision">
+              To be the most trusted name in secure, practical tech education: the place where the people who secure the
+              century are trained.
+            </p>
+          </div>
+        </div>
+
+        <div class="values-grid" aria-label="Core Values">
+          <div class="value-item">
+            <span class="value-num">01</span>
+            <h3 data-i18n="about.v1Title">Security First</h3>
+            <p data-i18n="about.v1Desc">Every track carries a protective mindset.</p>
+          </div>
+          <div class="value-item">
+            <span class="value-num">02</span>
+            <h3 data-i18n="about.v2Title">Practical Mastery</h3>
+            <p data-i18n="about.v2Desc">We teach by building, breaking and fixing.</p>
+          </div>
+          <div class="value-item">
+            <span class="value-num">03</span>
+            <h3 data-i18n="about.v3Title">Integrity</h3>
+            <p data-i18n="about.v3Desc">Honest standards, honest results.</p>
+          </div>
+          <div class="value-item">
+            <span class="value-num">04</span>
+            <h3 data-i18n="about.v4Title">Curiosity</h3>
+            <p data-i18n="about.v4Desc">Always learning, always asking why.</p>
+          </div>
+          <div class="value-item">
+            <span class="value-num">05</span>
+            <h3 data-i18n="about.v5Title">Excellence</h3>
+            <p data-i18n="about.v5Desc">Premium quality in every detail.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ENROLLMENT & WHATSAPP SUBSCRIPTION + FAQ -->
+    <section id="enroll" class="section" aria-labelledby="enroll-title">
+      <div class="container enroll-grid">
+        <!-- Interactive WhatsApp Subscription Builder -->
+        <div class="enroll-card card-carbon">
+          <span class="label-mono" data-i18n="enroll.eyebrow">DIRECT ADMISSIONS</span>
+          <h2 id="enroll-title" class="section-title" data-i18n="enroll.title">Subscribe to the SOC Diploma</h2>
+          <div class="gold-rule" aria-hidden="true"></div>
+          <p class="enroll-desc" data-i18n="enroll.desc">
+            Ready to join or have questions about schedule, fees, or prerequisites? Customize your inquiry below and
+            continue directly to our WhatsApp admissions desk.
+          </p>
+
+          <form id="wa-enroll-form" class="enroll-form">
+            <div class="form-row">
+              <label for="learner-name" class="input-label" data-i18n="enroll.nameLabel">Your Name</label>
+              <input type="text" id="learner-name" class="text-input" placeholder="e.g. Omar Hassan" />
+            </div>
+
+            <div class="form-row">
+              <label for="learner-level" class="input-label" data-i18n="enroll.levelLabel">Current Background</label>
+              <select id="learner-level" class="text-input">
+                <option value="Beginner starting from scratch">Beginner — Starting from scratch</option>
+                <option value="CS / Engineering Student or Graduate">CS / Engineering Student or Graduate</option>
+                <option value="IT / Networking background pivoting to SOC">IT / Networking pivoting to Cybersecurity
+                </option>
+              </select>
+            </div>
+
+            <div class="form-row">
+              <label for="inquiry-type" class="input-label" data-i18n="enroll.intentLabel">What would you like to
+                do?</label>
+              <select id="inquiry-type" class="text-input">
+                <option value="Subscribe & reserve a seat in the SOC Diploma">Subscribe &amp; reserve my seat in the SOC
+                  Diploma</option>
+                <option value="Know full details, schedule, and tuition fees">Get full details, schedule &amp; tuition
+                  fees</option>
+                <option value="Ask a mentor if the SOC Diploma fits my level">Speak with an advisor about prerequisites
+                </option>
+              </select>
+            </div>
+
+            <div class="wa-preview-box">
+              <span class="label-mono">WHATSAPP MESSAGE PREVIEW · +20 106 905 3573</span>
+              <p id="wa-message-preview" class="wa-preview-text"></p>
+            </div>
+
+            <button type="submit" class="btn btn-gold btn-lg btn-full">
+              <svg class="wa-icon" viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M12.04 2C6.52 2 2.04 6.48 2.04 12c0 1.77.46 3.5 1.34 5.02L2 22l5.12-1.34A9.96 9.96 0 0 0 12.04 22c5.52 0 10-4.48 10-10S17.56 2 12.04 2zm5.82 14.12c-.25.7-1.45 1.34-2.01 1.42-.52.08-1.18.11-1.91-.12-.44-.14-1-.33-1.72-.64-3.03-1.31-5.01-4.37-5.16-4.57-.15-.2-1.23-1.64-1.23-3.13 0-1.49.78-2.22 1.06-2.52.28-.3.6-.38.8-.38.2 0 .4 0 .58.01.19.01.44-.07.69.53.25.6.86 2.1.94 2.25.08.15.13.33.03.53-.1.2-.15.33-.3.5-.15.18-.32.39-.45.53-.15.15-.31.31-.13.61.18.3.79 1.3 1.7 2.11 1.17 1.04 2.15 1.36 2.45 1.51.3.15.48.13.66-.08.18-.2.75-.88.95-1.18.2-.3.4-.25.67-.15.28.1 1.74.82 2.04.97.3.15.5.22.58.35.07.12.07.72-.18 1.42z" />
+              </svg>
+              <span data-i18n="enroll.submitBtn">Continue to WhatsApp Chat</span>
+            </button>
+          </form>
+        </div>
+
+        <!-- FAQ Accordion -->
+        <div class="faq-column">
+          <span class="label-mono" data-i18n="faq.eyebrow">FREQUENT QUESTIONS</span>
+          <h3 class="faq-heading" data-i18n="faq.title">Everything You Need to Know</h3>
+          <div class="gold-rule" aria-hidden="true"></div>
+
+          <div class="faq-list">
+            <div class="faq-item is-open">
+              <button type="button" class="faq-trigger" aria-expanded="true">
+                <span data-i18n="faq.q1">Do I need prior cybersecurity experience for the SOC Diploma?</span>
+                <span class="faq-plus" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-panel">
+                <p data-i18n="faq.a1">No prior security job experience is required. Our first three modules build your
+                  Networking, Windows &amp; Active Directory, and Linux fundamentals from the ground up before moving
+                  into CyberOps, SIEM, and Incident Response.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false">
+                <span data-i18n="faq.q2">Is the training theoretical or practical?</span>
+                <span class="faq-plus" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-panel" hidden>
+                <p data-i18n="faq.a2">Practical mastery is one of our core values. Every concept is paired with hands-on
+                  labs, real log datasets, packet captures, and simulated SOC triage exercises.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false">
+                <span data-i18n="faq.q3">How do I subscribe and confirm my seat?</span>
+                <span class="faq-plus" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-panel" hidden>
+                <p data-i18n="faq.a3">Click any WhatsApp button on this page to message our admissions team directly at
+                  +20 106 905 3573. You will receive the full syllabus, upcoming schedule, tuition options, and
+                  registration steps.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false">
+                <span data-i18n="faq.q4">When will AI, Data Science, and Web Development launch?</span>
+                <span class="faq-plus" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-panel" hidden>
+                <p data-i18n="faq.a4">We are launching Syntra with our flagship Cybersecurity SOC Diploma first, with
+                  AI, Data Science, and Web Development tracks following next. Message us on WhatsApp to join the
+                  priority waitlist.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER (Full Horizontal Lockup >= 220px wide with tagline per Guidelines p.06) -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="brand-lockup brand-lockup--full">
+          <svg class="syntra-shield" viewBox="0 0 64 64" width="54" height="54" fill="none" aria-hidden="true">
+            <path d="M32 6L54 14.5V31C54 44.5 44.5 54.8 32 59C19.5 54.8 10 44.5 10 31V14.5L32 6Z" stroke="#D4AF37"
+              stroke-width="3.2" stroke-linejoin="round" />
+            <path d="M32 10.6L49.5 17.4V30.8C49.5 41.8 41.8 50.3 32 54C22.2 50.3 14.5 41.8 14.5 30.8V17.4L32 10.6Z"
+              stroke="#D4AF37" stroke-width="1.1" stroke-opacity="0.72" stroke-linejoin="round" />
+            <path
+              d="M40 22.5C38.8 19.7 35.8 18.2 32.1 18.2C26.9 18.2 23.8 21 23.8 24.7C23.8 28.9 28.2 30.3 32.6 31.6C37.2 32.9 41 34.6 41 39.1C41 43.3 37.2 46.2 31.8 46.2C27.5 46.2 24.1 44.3 22.8 41.4"
+              stroke="#D4AF37" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+            <circle cx="40" cy="22.5" r="2.8" fill="#D4AF37" />
+            <circle cx="22.8" cy="41.4" r="2.8" fill="#D4AF37" />
+          </svg>
+          <div class="brand-text-stack">
+            <span class="brand-wordmark brand-wordmark--lg">SYNTRA</span>
+            <span class="brand-tagline">SECURE THE CENTURY</span>
+          </div>
+        </div>
+        <p class="footer-slogan" data-i18n="footer.slogan">We make sure to secure the century.</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="#soc-diploma" data-i18n="nav.soc">SOC Diploma</a>
+        <a href="#curriculum" data-i18n="nav.curriculum">Curriculum</a>
+        <a href="#soc-lab" data-i18n="nav.lab">Live SOC Lab</a>
+        <a href="#tracks" data-i18n="nav.tracks">Tracks</a>
+        <a href="#about" data-i18n="nav.about">About</a>
+      </div>
+
+      <div class="footer-contact">
+        <span class="label-mono" data-i18n="footer.admissions">WHATSAPP ADMISSIONS</span>
+        <a href="https://wa.me/201069053573?text=Hello%20Syntra%20Team%2C%20I%20would%20like%20to%20know%20more%20details%20about%20the%20SOC%20Diploma."
+          target="_blank" rel="noopener noreferrer" class="footer-wa-num">
+          +20 106 905 3573
+        </a>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span>© 2026 SYNTRA · Technology Learning Center</span>
+      <span class="footer-tracks-line">Cybersecurity · Artificial Intelligence · Data Science · Web Development</span>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Quick-Chat Button -->
+  <a href="https://wa.me/201069053573?text=Hello%20Syntra%20Team%2C%20I%20would%20like%20to%20know%20more%20details%20and%20subscribe%20to%20the%20SOC%20Diploma."
+    target="_blank" rel="noopener noreferrer" class="floating-wa"
+    aria-label="Chat with Syntra on WhatsApp (+20 106 905 3573)">
+    <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true">
+      <path
+        d="M12.04 2C6.52 2 2.04 6.48 2.04 12c0 1.77.46 3.5 1.34 5.02L2 22l5.12-1.34A9.96 9.96 0 0 0 12.04 22c5.52 0 10-4.48 10-10S17.56 2 12.04 2zm5.82 14.12c-.25.7-1.45 1.34-2.01 1.42-.52.08-1.18.11-1.91-.12-.44-.14-1-.33-1.72-.64-3.03-1.31-5.01-4.37-5.16-4.57-.15-.2-1.23-1.64-1.23-3.13 0-1.49.78-2.22 1.06-2.52.28-.3.6-.38.8-.38.2 0 .4 0 .58.01.19.01.44-.07.69.53.25.6.86 2.1.94 2.25.08.15.13.33.03.53-.1.2-.15.33-.3.5-.15.18-.32.39-.45.53-.15.15-.31.31-.13.61.18.3.79 1.3 1.7 2.11 1.17 1.04 2.15 1.36 2.45 1.51.3.15.48.13.66-.08.18-.2.75-.88.95-1.18.2-.3.4-.25.67-.15.28.1 1.74.82 2.04.97.3.15.5.22.58.35.07.12.07.72-.18 1.42z" />
+    </svg>
+    <span class="floating-wa-label" data-i18n="float.wa">Subscribe via WhatsApp</span>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
